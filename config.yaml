@@ -1,0 +1,26 @@
+# JEP Watcher Configuration
+
+# How often to check for JEP changes
+check_interval: 1h
+
+# Directory to store JEP data (JSON files)
+data_dir: ./data
+
+# Base URL for JEP pages
+jep_base_url: https://openjdk.org/jeps
+
+# Maximum number of concurrent HTTP requests
+max_concurrency: 5
+
+# Telegram configuration
+# Set TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID environment variables
+telegram:
+  # bot_token: ""  # Use TELEGRAM_BOT_TOKEN env var
+  # chat_id: 0     # Use TELEGRAM_CHAT_ID env var
+
+# Claude API configuration
+# Set CLAUDE_API_KEY environment variable
+claude:
+  # api_key: ""    # Use CLAUDE_API_KEY env var
+  model: claude-3-5-haiku-latest
+  max_tokens: 500
